@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Как подготовиться к зачету</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--tg-theme-bg-color, #f0f2f5);
+      color: var(--tg-theme-text-color, #1a1a1a);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--tg-theme-button-color, linear-gradient(135deg, #667eea 0%, #764ba2 100%));
+      color: var(--tg-theme-button-text-color, #fff);
+      text-align: center;
+      padding: 40px 20px;
+      border-radius: 0 0 20px 20px;
+    }
+    header h1 {
+      font-size: 1.8rem;
+      margin-bottom: 8px;
+    }
+    header p {
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 16px;
+    }
+    .card {
+      background: var(--tg-theme-secondary-bg-color, #fff);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .card h2 {
+      font-size: 1.3rem;
+      margin-bottom: 16px;
+      color: var(--tg-theme-text-color, #4a3f5c);
+      border-left: 4px solid var(--tg-theme-button-color, #667eea);
+      padding-left: 12px;
+    }
+    .tip-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .tip {
+      background: var(--tg-theme-bg-color, #f8f9ff);
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .tip .icon {
+      font-size: 1.5rem;
+      margin-bottom: 6px;
+    }
+    .tip h4 {
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+    }
+    .tip p {
+      font-size: 0.85rem;
+      color: var(--tg-theme-hint-color, #555);
+    }
+    .fear-section {
+      background: var(--tg-theme-secondary-bg-color, linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%));
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .fear-section h2 {
+      color: var(--tg-theme-text-color, #8b3a1f);
+      border-left-color: #e07c3c;
+    }
+    .step-list {
+      list-style: none;
+    }
+    .step-list li {
+      background: var(--tg-theme-bg-color, rgba(255,255,255,0.7));
+      margin-bottom: 10px;
+      padding: 14px 16px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+    .step-list li strong {
+      color: var(--tg-theme-link-color, #8b3a1f);
+    }
+    .quote {
+      font-style: italic;
+      text-align: center;
+      padding: 24px;
+      background: var(--tg-theme-secondary-bg-color, #fff);
+      border-radius: 12px;
+      margin-bottom: 20px;
+      font-size: 1rem;
+      color: var(--tg-theme-hint-color, #555);
+    }
+    .plan-list {
+      padding-left: 20px;
+      color: var(--tg-theme-text-color, #555);
+    }
+    .plan-list li {
+      margin-bottom: 10px;
+      font-size: 0.9rem;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: var(--tg-theme-hint-color, #888);
+      font-size: 0.8rem;
+    }
+    @media (max-width: 480px) {
+      .tip-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <script>
+    const tg = window.Telegram?.WebApp;
+    if (tg) {
+      tg.expand();
+      tg.enableClosingConfirmation();
+    }
+  </script>
+
+<header>
+  <h1>🎓 Легкая подготовка к зачету</h1>
+  <p>Как быстро подготовиться и не бояться отвечать</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>⏱ Как быстро подготовиться</h2>
+    <div class="tip-grid">
+      <div class="tip">
+        <div class="icon">📌</div>
+        <h4>Метод 3-х вопросов</h4>
+        <p>Выпиши 3 главных темы. Разбери их по схеме: определение, пример, вывод.</p>
+      </div>
+      <div class="tip">
+        <div class="icon">🗺️</div>
+        <h4>Ментальные карты</h4>
+        <p>Нарисуй схему: в центре предмет, от него ветки — темы. Картина целиком за 10 мин.</p>
+      </div>
+      <div class="tip">
+        <div class="icon">🎤</div>
+        <h4>Объясни вслух</h4>
+        <p>Расскажи тему пустому стулу. Если можешь объяснить просто — ты готов.</p>
+      </div>
+      <div class="tip">
+        <div class="icon">📝</div>
+        <h4>Шпаргалки-схемы</h4>
+        <p>Пиши не текст, а схемы: стрелки, ключевые слова, формулы.</p>
+      </div>
+      <div class="tip">
+        <div class="icon">⏳</div>
+        <h4>Правило 20/80</h4>
+        <p>20% усилий дают 80% результата. Найди важное и сфокусируйся.</p>
+      </div>
+      <div class="tip">
+        <div class="icon">🔄</div>
+        <h4>Интервальные повторения</h4>
+        <p>Повтори через 10 мин, через час и перед сном.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="fear-section">
+    <h2>😨 Как не бояться рассказывать</h2>
+    <ul class="step-list">
+      <li><strong>1. Дыши.</strong> 3 глубоких вдоха-выдоха перед ответом успокоят за 30 секунд.</li>
+      <li><strong>2. Начинай с главного.</strong> Скажи: «Тема — ... Суть в том, что ...» Дальше легче.</li>
+      <li><strong>3. Преподаватель — не враг.</strong> Он хочет услышать ответ, а не завалить.</li>
+      <li><strong>4. Если забыл — не молчи.</strong> Скажи: «Дайте секунду вспомнить». Пауза — нормально.</li>
+      <li><strong>5. Жестикулируй.</strong> Руки помогают думать и выглядеть уверенно.</li>
+      <li><strong>6. Улыбнись.</strong> Снижает стресс и располагает преподавателя.</li>
+      <li><strong>7. Визуализируй успех.</strong> Представь, как уверенно отвечаешь и получаешь зачет.</li>
+    </ul>
+  </div>
+
+  <div class="quote">
+    «Страх живет в голове. Подготовка живет в действии. Начни делать — и страх уйдет.»
+  </div>
+
+  <div class="card">
+    <h2>⚡ Экспресс-план за 1 час</h2>
+    <ol class="plan-list">
+      <li><strong>00:00–00:15</strong> — Просмотри все вопросы. Просто прочитай.</li>
+      <li><strong>00:15–00:35</strong> — Выбери 3 самых сложных и разбери: что? как? почему?</li>
+      <li><strong>00:35–00:50</strong> — Проговори вслух каждый из 3-х вопросов.</li>
+      <li><strong>00:50–01:00</strong> — Расслабься, выпей воды, глубоко подыши.</li>
+    </ol>
+  </div>
+
+</div>
+
+<footer>
+  Сделано для студентов · Подготовка к зачету — это просто
+</footer>
+
+</body>
+</html>
